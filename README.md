@@ -48,5 +48,6 @@ A curated list of resources for Makers
 
 
 # Tools and Site.
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual robotics resource guide with original hardware and software links.
 * [Eletronics Basics](https://www.rohm.com/electronics-basics)
 
